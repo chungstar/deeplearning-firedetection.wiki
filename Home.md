@@ -11,7 +11,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 ### 문제점 및 해결
 * colab을 통해서 트레이닝한 모델을 실제 프로젝트에 적용시킬려고 했으나 웹캠에 접근하기 어려운 문제가 발생
-> colab에서 트레이닝만 시키고 이를 다운로드해서 사용하는 것으로 해결
+> colab에서 트레이닝만 시키고 이를 다운로드해서 사용하는 것으로 해결하고자 한다.
+* colab을 통해서 트레이닝하지만 속도가 너무 느리다. 한 epoch당 2시간이라는 시간이 나온다
+> 추가적인 해결이 필요
 
 ### reference
 * https://github.com/spacewalk01/yolov5-fire-detection/tree/main/datasets
