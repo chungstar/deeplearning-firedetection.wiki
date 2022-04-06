@@ -5,7 +5,7 @@ Welcome to the deeplearning-firedetection wiki!
 ## 5주차
 ### 프로젝트 진행 상황
 * yolov5 설치 및 커스텀 트레이닝
-* 트레이닝에는 colab을 활용
+* 트레이닝에는 colab을 활용 <br>
 ![image](https://user-images.githubusercontent.com/58381211/162053101-ae7299be-0820-466c-9fc0-f952e9d09505.png)
 > https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
 * 참고 데이터셋
