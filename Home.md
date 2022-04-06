@@ -9,7 +9,12 @@ Welcome to the deeplearning-firedetection wiki!
 * 참고 데이터셋
 > https://github.com/spacewalk01/yolov5-fire-detection/tree/main/datasets
 
+### 문제점 및 해결
+* colab을 통해서 트레이닝한 모델을 실제 프로젝트에 적용시킬려고 했으나 웹캠에 접근하기 어려운 문제가 발생
+> colab에서 트레이닝만 시키고 이를 다운로드해서 사용하는 것으로 해결
+
 ### reference
 * https://github.com/spacewalk01/yolov5-fire-detection/tree/main/datasets
 * https://www.youtube.com/watch?v=T0DO1C8uYP8&t=612s
 * https://github.com/ultralytics/yolov5
+
