@@ -17,7 +17,7 @@ Welcome to the deeplearning-firedetection wiki!
 > colab에서 트레이닝만 시키고 이를 다운로드해서 사용하는 것으로 해결하고자 한다.
 * colab을 통해서 트레이닝하는데 속도가 생각보다 느린 문제. 한 epoch당 거의 2시간이라는 시간이 걸린다.
 ![속도가 너무 느리다](https://user-images.githubusercontent.com/58381211/162066766-7bbd9cb0-8174-4728-88b1-29b695c73d45.png)
-> epoch수를 줄이는 방향으로 가야할 것 같다.
+> 다른 방향으로 가거나 epoch수를 줄이는 방향으로 가야할 것 같다.
 
 ### reference
 * https://github.com/spacewalk01/yolov5-fire-detection/tree/main/datasets
