@@ -24,6 +24,6 @@ Welcome to the deeplearning-firedetection wiki!
 * https://www.youtube.com/watch?v=T0DO1C8uYP8&t=612s
 * https://github.com/ultralytics/yolov5
 
-## 
+## 6주차
 ### 영상
 https://drive.google.com/file/d/1-8Myql0nd23ILuqYvj7rITSYW6YLJPty/view?usp=sharing
