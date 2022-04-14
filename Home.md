@@ -26,6 +26,7 @@ Welcome to the deeplearning-firedetection wiki!
 
 ## 7주차
 코랩을 통한 커스텀 트레이닝이 완료되었다.
+* https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
 
 ### 라벨링과 예측 비교
 <figure class="half">
