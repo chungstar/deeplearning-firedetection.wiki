@@ -37,7 +37,8 @@ Welcome to the deeplearning-firedetection wiki!
 ![PR_curve](https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png)
 ![R_curve](https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png)
 
-### 트레이닝된 모델
+### 트레이닝된 모델 링크
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
+
 ### 영상
 https://drive.google.com/file/d/1-8Myql0nd23ILuqYvj7rITSYW6YLJPty/view?usp=sharing
