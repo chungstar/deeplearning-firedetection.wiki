@@ -27,6 +27,7 @@ Welcome to the deeplearning-firedetection wiki!
 ## 7주차
 코랩을 통한 커스텀 트레이닝이 완료되었다.
 * https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
+pc에 아나콘다를 설치해서 트레이닝한 모델을 실행시킨다.
 
 ### 라벨링과 예측 비교
 <figure class="half">
@@ -51,6 +52,7 @@ Welcome to the deeplearning-firedetection wiki!
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
 
 ### 영상
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
 
 ### reference
 * https://ropiens.tistory.com/44
