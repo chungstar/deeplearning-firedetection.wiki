@@ -51,7 +51,7 @@ pc에 아나콘다를 설치해서 트레이닝한 모델을 실행시킨다.
 ### 트레이닝된 모델 링크
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
 
-### 영상
+### 웹캠을 통한 실습 영상
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
 
 ### reference
