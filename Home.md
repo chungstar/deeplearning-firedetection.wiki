@@ -38,16 +38,13 @@ Welcome to the deeplearning-firedetection wiki!
     <img src="https://user-images.githubusercontent.com/58381211/163315999-f35956fd-7c96-4120-b905-6d7fb4557b93.jpg" width="45%">
 </figure>
 
-### p커브 pr커브 r커브
+### P_curve, PR_curve, R_curve
 <figure class="third">
    <img src="https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png" width="33%">
    <img src="https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png" width="33%">
    <img src="https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png" width="33%">
 </figure>
 
-![P_curve](https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png)
-![PR_curve](https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png)
-![R_curve](https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png)
 
 ### 트레이닝된 모델 링크
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
