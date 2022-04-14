@@ -29,9 +29,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 ### 라벨링과 예측 비교
 <center class="half">
-    <img src="https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg" width="300">
-    <img src="https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg" width="300">
-</ce
+    <img src="https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg" width="50%">
+    <img src="https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg" width="50%">
+</center>
 
 
 
@@ -40,9 +40,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 ### p커브 pr커브 r커브
 <figure class="third">
-   <img src="https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png" width="30%">
-   <img src="https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png" width="30%">
-   <img src="https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png" width="30%">
+   <img src="https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png" width="33%">
+   <img src="https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png" width="33%">
+   <img src="https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png" width="33%">
 </figure>
 
 ![P_curve](https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png)
