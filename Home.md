@@ -26,8 +26,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 # 7주차
 코랩을 통한 커스텀 트레이닝이 완료되었다.
+![image](https://user-images.githubusercontent.com/58381211/163353027-6f82799f-bce5-455a-a9b0-0596870c2608.png)
 
-* https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
+> https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
 
 ### 라벨링과 예측 비교
 <figure class="half">
@@ -58,9 +59,9 @@ pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
 * https://drive.google.com/file/d/1TN07wjCxQHbt847N1DPO0Jqpo9ENrd6f/view?usp=sharing
 
-### 해야할 작업
-화재를 감지했을때 firebase에 업로드하는 코드 작성
+### 앞으로 해야할 작업
+일정 시간 이상 화재를 감지했을때 firebase에 업로드하는 코드 작성
 
 ### reference
-pc에 yolov5 설치
-* https://ropiens.tistory.com/44
+* pc에 yolov5 설치
+> https://ropiens.tistory.com/44
