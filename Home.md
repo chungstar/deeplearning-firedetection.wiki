@@ -62,4 +62,5 @@ pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
 화재를 감지했을때 firebase에 업로드하는 코드 작성
 
 ### reference
+pc에 yolov5 설치
 * https://ropiens.tistory.com/44
