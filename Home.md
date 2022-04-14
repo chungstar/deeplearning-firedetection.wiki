@@ -41,4 +41,4 @@ Welcome to the deeplearning-firedetection wiki!
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
 
 ### 영상
-https://drive.google.com/file/d/1-8Myql0nd23ILuqYvj7rITSYW6YLJPty/view?usp=sharing
+
