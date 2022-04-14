@@ -26,7 +26,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 ## 7주차
 코랩을 통한 커스텀 트레이닝이 완료되었다.
+
 * https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
+
 pc에 아나콘다를 설치해서 트레이닝한 모델을 실행시킨다.
 
 ### 라벨링과 예측 비교
