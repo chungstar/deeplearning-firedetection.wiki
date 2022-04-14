@@ -2,7 +2,7 @@ Welcome to the deeplearning-firedetection wiki!
 
 졸업프로젝트
 
-## 6주차
+# 6주차
 ### 프로젝트 진행 상황
 * yolov5 설치 및 커스텀 트레이닝
 * 트레이닝에는 colab을 활용 <br>
@@ -24,12 +24,10 @@ Welcome to the deeplearning-firedetection wiki!
 * https://www.youtube.com/watch?v=T0DO1C8uYP8&t=612s
 * https://github.com/ultralytics/yolov5
 
-## 7주차
+# 7주차
 코랩을 통한 커스텀 트레이닝이 완료되었다.
 
 * https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
-
-pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
 
 ### 라벨링과 예측 비교
 <figure class="half">
@@ -49,6 +47,8 @@ pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
    <img src="https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png" width="33%">
 </figure>
 
+
+pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
 
 ### 트레이닝된 모델 링크
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
