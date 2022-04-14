@@ -38,10 +38,6 @@ Welcome to the deeplearning-firedetection wiki!
     <img src="https://user-images.githubusercontent.com/58381211/163315999-f35956fd-7c96-4120-b905-6d7fb4557b93.jpg" width="45%">
 </figure>
 
-
-![val_batch1_labels](https://user-images.githubusercontent.com/58381211/163315995-39186a04-920e-48f4-be63-e2c200ab4263.jpg)
-![val_batch1_pred](https://user-images.githubusercontent.com/58381211/163315999-f35956fd-7c96-4120-b905-6d7fb4557b93.jpg)
-
 ### p커브 pr커브 r커브
 <figure class="third">
    <img src="https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png" width="33%">
