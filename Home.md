@@ -58,5 +58,8 @@ pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
 * https://drive.google.com/file/d/1TN07wjCxQHbt847N1DPO0Jqpo9ENrd6f/view?usp=sharing
 
+### 해야할 작업
+화재를 감지했을때 firebase에 업로드하는 코드 작성
+
 ### reference
 * https://ropiens.tistory.com/44
