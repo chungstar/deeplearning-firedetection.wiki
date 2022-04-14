@@ -40,9 +40,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 ### p커브 pr커브 r커브
 <figure class="third">
-   <img src="https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png">
-   <img src="https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png">
-   <img src="https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png">
+   <img src="https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png" width="30%">
+   <img src="https://user-images.githubusercontent.com/58381211/163316101-74ae14a3-05bc-41a1-9e9b-9fdf82e9767e.png" width="30%">
+   <img src="https://user-images.githubusercontent.com/58381211/163316104-687a0781-4a2f-464c-b574-c7fadcb574dd.png" width="30%">
 </figure>
 
 ![P_curve](https://user-images.githubusercontent.com/58381211/163316106-520b39a2-d271-4baa-8bbf-466ce4ccb882.png)
