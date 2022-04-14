@@ -55,6 +55,6 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 
 ### 웹캠을 통한 실습 영상
 ![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
-
+* https://drive.google.com/file/d/1TN07wjCxQHbt847N1DPO0Jqpo9ENrd6f/view?usp=sharing
 ### reference
 * https://ropiens.tistory.com/44
