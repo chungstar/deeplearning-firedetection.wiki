@@ -58,8 +58,6 @@ Welcome to the deeplearning-firedetection wiki!
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
 
 
-pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
-
 
 ### 앞으로 해야할 작업
 일정 시간 이상 화재를 감지했을때 firebase에 업로드하는 코드 작성
