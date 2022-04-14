@@ -25,6 +25,10 @@ Welcome to the deeplearning-firedetection wiki!
 * https://github.com/ultralytics/yolov5
 
 ## 6주차
+### 라벨링과 예측 비교
+![val_batch0_labels](https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg)
+![val_batch0_pred](https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg)
+
 ### 트레이닝된 모델
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
 ### 영상
