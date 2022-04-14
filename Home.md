@@ -25,10 +25,14 @@ Welcome to the deeplearning-firedetection wiki!
 * https://github.com/ultralytics/yolov5
 
 # 7주차
-코랩을 통한 커스텀 트레이닝이 완료되었다.
+### 프로젝트 진행 상황
+* 코랩을 통한 커스텀 트레이닝 완료.
 ![image](https://user-images.githubusercontent.com/58381211/163353027-6f82799f-bce5-455a-a9b0-0596870c2608.png)
-
 > https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
+
+* 웹캠을 통한 실제 작동 영상
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
+> https://drive.google.com/file/d/1TN07wjCxQHbt847N1DPO0Jqpo9ENrd6f/view?usp=sharing
 
 ### 라벨링과 예측 비교
 <figure class="half">
@@ -54,10 +58,6 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 
 pc에서 아나콘다를 통해 트레이닝한 모델을 실행시킨다.
 
-
-### 웹캠을 통한 실제 작동 영상
-![ezgif com-gif-maker](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
-* https://drive.google.com/file/d/1TN07wjCxQHbt847N1DPO0Jqpo9ENrd6f/view?usp=sharing
 
 ### 앞으로 해야할 작업
 일정 시간 이상 화재를 감지했을때 firebase에 업로드하는 코드 작성
