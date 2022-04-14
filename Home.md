@@ -31,7 +31,7 @@ Welcome to the deeplearning-firedetection wiki!
 ![image](https://user-images.githubusercontent.com/58381211/163353027-6f82799f-bce5-455a-a9b0-0596870c2608.png)
 > https://colab.research.google.com/drive/1zhVfIz68cwyLKCizHS3kZcWpKraCDfvq#scrollTo=g1dpIm0dzs8s
 
-* 웹캠을 통한 실제 작동
+* 실제 작동
 
 ![gif](https://user-images.githubusercontent.com/58381211/163347036-d9b8c386-1a87-4578-b2d9-93a3ff870c52.gif)
 > https://drive.google.com/file/d/1TN07wjCxQHbt847N1DPO0Jqpo9ENrd6f/view?usp=sharing
