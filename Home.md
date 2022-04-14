@@ -25,10 +25,14 @@ Welcome to the deeplearning-firedetection wiki!
 * https://github.com/ultralytics/yolov5
 
 ## 7주차
-트레이닝이 완료되었다.
+코랩을 통한 커스텀 트레이닝이 완료되었다.
+
 ### 라벨링과 예측 비교
-<img src="https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg" width="50%">
-<img src="https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg" width="50%">
+<center class="half">
+    <img src="https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg" width="50%">
+    <img src="https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg" width="50%">
+center>
+
 
 
 ![val_batch1_labels](https://user-images.githubusercontent.com/58381211/163315995-39186a04-920e-48f4-be63-e2c200ab4263.jpg)
