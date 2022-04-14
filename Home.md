@@ -28,10 +28,10 @@ Welcome to the deeplearning-firedetection wiki!
 코랩을 통한 커스텀 트레이닝이 완료되었다.
 
 ### 라벨링과 예측 비교
-<center class="half">
+<figure class="half">
     <img src="https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg" width="50%">
     <img src="https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg" width="50%">
-</center>
+</figure>
 
 
 
