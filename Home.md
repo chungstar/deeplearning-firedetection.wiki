@@ -31,7 +31,7 @@ Welcome to the deeplearning-firedetection wiki!
 <center class="half">
     <img src="https://user-images.githubusercontent.com/58381211/163315868-055b4a51-3aec-4cb4-995d-2560dada9363.jpg" width="300">
     <img src="https://user-images.githubusercontent.com/58381211/163315870-f6416331-e20a-43e4-a8ee-30725d2c19ef.jpg" width="300">
-</center>
+</ce
 
 
 
@@ -48,3 +48,5 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 
 ### 영상
 
+### reference
+* https://ropiens.tistory.com/44
