@@ -58,10 +58,6 @@ Welcome to the deeplearning-firedetection wiki!
 https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=sharing
 
 
-
-### 앞으로 해야할 작업
-일정 시간 이상 화재를 감지했을때 firebase에 업로드하는 코드 작성
-
 ### reference
 * pc에 yolov5 설치
 > https://ropiens.tistory.com/44
