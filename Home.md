@@ -65,18 +65,3 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 # 8주차 
 
 ## 중간 발표
-
-# 9주차
-중간고사 이후 firebase와 안드로이드 앱에 대해서 더 공부하고 프로젝트에 적용시킬 예정입니다
-## Firebase
-
-![image](https://user-images.githubusercontent.com/58381211/165730634-a1279e69-b9a5-40e0-b9e0-217534855ae4.png)
-
-https://firebase.google.com/docs/reference/admin/python/firebase_admin?hl=ko
-
-### firebase가 좋은점
-
-[![firebase](http://img.youtube.com/vi/cQimgQdTpeQ/0.jpg)](https://youtu.be/cQimgQdTpeQ?t=0s) 
-
-
-## 안드로이드 앱개발
