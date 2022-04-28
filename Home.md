@@ -62,7 +62,10 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 * pc에 yolov5 설치
 > https://ropiens.tistory.com/44
 
-# 8주차 중간 발표
+# 8주차 
+
+## 중간 발표
 
 # 9주차
 
+## 
