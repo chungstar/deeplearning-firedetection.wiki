@@ -69,6 +69,8 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 # 9주차
 중간고사 기간 이후 firebase와 안드로이드 앱에 대해서 더 공부하고 프로젝트에 적용시킬 예정입니다
 ## Firebase
+![image](https://user-images.githubusercontent.com/58381211/165730552-5d134a12-5a70-46ec-8b14-3ef86ee87d39.png)
+
 ### 왜 firebase
 
 ## 안드로이드 앱
