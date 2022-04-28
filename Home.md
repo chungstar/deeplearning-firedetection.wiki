@@ -67,5 +67,8 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 ## 중간 발표
 
 # 9주차
-
+중간고사 기간 이후 firebase와 안드로이드 앱에 대해서 더 공부하고 프로젝트에 적용시킬 예정입니다
 ## Firebase
+### 왜 firebase
+
+## 안드로이드 앱
