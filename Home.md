@@ -75,5 +75,6 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 https://firebase.google.com/docs/reference/admin/python/firebase_admin?hl=ko
 
 ### firebase가 좋은점
+[![Video Label](http://img.youtube.com/vi/uLR1RNqJ1Mw/0.jpg)](https://youtu.be/cQimgQdTpeQ=0s)
 https://youtu.be/cQimgQdTpeQ
 ## 안드로이드 앱
