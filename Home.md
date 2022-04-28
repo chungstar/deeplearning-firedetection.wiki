@@ -72,8 +72,8 @@ https://drive.google.com/file/d/1DeeM1V9M7CQx7iZ8WjmKl0IKPo6ItLUv/view?usp=shari
 
 ![image](https://user-images.githubusercontent.com/58381211/165730634-a1279e69-b9a5-40e0-b9e0-217534855ae4.png)
 
-https://firebase.google.com/?hl=ko
+https://firebase.google.com/docs/reference/admin/python/firebase_admin?hl=ko
 
-### 왜 firebase가 좋
-
+### firebase가 좋은점
+https://youtu.be/cQimgQdTpeQ
 ## 안드로이드 앱
