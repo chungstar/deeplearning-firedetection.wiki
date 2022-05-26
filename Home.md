@@ -13,7 +13,7 @@ Welcome to the deeplearning-firedetection wiki!
 > https://www.anaconda.com/
 
 2. 아나콘다(anaconda prompt) 실행
-> 
+> 아나콘다 환경 생성
 ```
 conda create -n yolov5 python=3.8
 ```
