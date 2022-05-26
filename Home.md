@@ -21,6 +21,6 @@ conda create -n yolov5 python=3.8
 ```
 conda activate yolov5
 ```
-3. 구글 클라우드에서 다운로드 후 C:\Users\사용자이름에 붙여넣는다.
+3. 구글 클라우드에서 다운로드 후 C:\Users\사용자이름\에 붙여넣는다.
 > https://drive.google.com/drive/folders/1DtLqMpSnTkVEkH7Uvb-6zTFw5mtV_2_R?usp=sharing
 
