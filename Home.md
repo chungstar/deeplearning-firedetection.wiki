@@ -14,8 +14,9 @@ Welcome to the deeplearning-firedetection wiki!
 
 2. 아나콘다(anaconda prompt) 실행
 > 
-`
+``
 conda create -n yolov5 python=3.8
-
+``
+``
 conda activate yolov5
-`
+``
