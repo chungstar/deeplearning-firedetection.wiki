@@ -16,7 +16,8 @@ Welcome to the deeplearning-firedetection wiki!
 > 
 ```
 conda create -n yolov5 python=3.8
-```<br>
+```
+
 ``
 conda activate yolov5
 ``
