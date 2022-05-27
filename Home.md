@@ -12,7 +12,7 @@ Welcome to the deeplearning-firedetection wiki!
 1. 아나콘다 설치
 > https://www.anaconda.com/
 
-2. 구글 클라우드에서 다운로드 후 yolov5 폴더를 C:\Users\사용자이름\에 붙여넣는다.
+2. 구글 클라우드에서 다운로드 후 yolov5 폴더를 `C:\Users\사용자이름\`에 붙여넣는다.
 > https://drive.google.com/drive/folders/1DtLqMpSnTkVEkH7Uvb-6zTFw5mtV_2_R?usp=sharing
 
 3. 아나콘다(anaconda prompt) 실행
