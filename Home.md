@@ -32,3 +32,6 @@ cd yolov5
 ```
 python detect.py --source 0 --weights best.pt --conf 0.3 --save-crop
 ```
+```
+pip install -r requirements.txt
+```
