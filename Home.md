@@ -16,6 +16,7 @@ Welcome to the deeplearning-firedetection wiki!
 > https://drive.google.com/drive/folders/1DtLqMpSnTkVEkH7Uvb-6zTFw5mtV_2_R?usp=sharing
 
 3. 아나콘다(anaconda prompt) 실행<br>
+
 3-1. 아나콘다 환경 생성
 ```
 conda create -n yolov5 python=3.8
