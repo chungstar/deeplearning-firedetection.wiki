@@ -25,7 +25,7 @@ conda create -n yolov5 python=3.8
 conda activate yolov5
 ```
 
-4. yolov5로 디렉토리를 바꾸기 및 실행
+4. yolov5로 디렉토리를 바꾸기, 필수요소 설치 및 실행
 ```
 cd yolov5
 ```
@@ -36,3 +36,5 @@ pip install -r requirements.txt
 ```
 python detect.py --source 0 --weights best.pt --conf 0.3 --save-crop
 ```
+결과물은
+` C:\Users\사용자이름\yolov5\runs\detect\`에 저장되며 ctrl + c를 통해 종료 시킬 수 있다.
