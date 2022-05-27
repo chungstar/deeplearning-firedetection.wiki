@@ -30,5 +30,5 @@ conda activate yolov5
 cd yolov5
 ```
 ```
-python test.py --source 0 --weights best.pt --conf 0.3 --save-crop
+python detect.py --source 0 --weights best.pt --conf 0.3 --save-crop
 ```
