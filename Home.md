@@ -37,4 +37,4 @@ pip install -r requirements.txt
 python detect.py --source 0 --weights best.pt --conf 0.3 --save-crop
 ```
 결과물은
-` C:\Users\사용자이름\yolov5\runs\detect\`에 저장되며 ctrl + c를 통해 종료 시킬 수 있다.
+` C:\Users\사용자이름\yolov5\runs\detect\`에 저장되며 `ctrl + c`를 통해 종료 시킬 수 있다.
