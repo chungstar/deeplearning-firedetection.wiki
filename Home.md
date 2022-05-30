@@ -17,11 +17,11 @@ Welcome to the deeplearning-firedetection wiki!
 
 3. 아나콘다(anaconda prompt) 실행<br>
 
-3-1. 아나콘다 환경 생성
++ 3-1. 아나콘다 환경 생성
 ```
 conda create -n yolov5 python=3.8
 ```
-3-2 yolov5 켜기
++ 3-2 yolov5 켜기
 ```
 conda activate yolov5
 ```
