@@ -10,13 +10,13 @@ Welcome to the deeplearning-firedetection wiki!
 > https://drive.google.com/drive/folders/1DtLqMpSnTkVEkH7Uvb-6zTFw5mtV_2_R?usp=sharing
 
 * 화재 감지
-https://drive.google.com/file/d/11u6ccNVLJIyXq2zUTmueHQAWwAphhqVs/view?usp=sharing
+> https://drive.google.com/file/d/11u6ccNVLJIyXq2zUTmueHQAWwAphhqVs/view?usp=sharing
 
 * 파이어베이스 업로드
-https://drive.google.com/file/d/1Ai1lHlyiMne1QvozocTemhqyhYYi0bat/view?usp=sharing
+> https://drive.google.com/file/d/1Ai1lHlyiMne1QvozocTemhqyhYYi0bat/view?usp=sharing
 
 * 푸시 알림
-https://drive.google.com/file/d/1KRJxcz1rynWumdg-gH6fMemd305m9V10/view?usp=sharing
+> https://drive.google.com/file/d/1KRJxcz1rynWumdg-gH6fMemd305m9V10/view?usp=sharing
 
 1. 아나콘다 설치
 > https://www.anaconda.com/
