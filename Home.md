@@ -9,6 +9,8 @@ Welcome to the deeplearning-firedetection wiki!
 * firedetect yolov5
 > https://drive.google.com/drive/folders/1DtLqMpSnTkVEkH7Uvb-6zTFw5mtV_2_R?usp=sharing
 
+* 
+
 1. 아나콘다 설치
 > https://www.anaconda.com/
 
