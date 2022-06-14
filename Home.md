@@ -1,7 +1,7 @@
 Welcome to the deeplearning-firedetection wiki!
 
 졸업프로젝트
-* 원페이지 
+* 원페이지 기획서
 > ![원페이지](https://user-images.githubusercontent.com/58381211/173383255-6d338d30-effd-40d2-992d-47bf14a1505a.jpg)
 
 
