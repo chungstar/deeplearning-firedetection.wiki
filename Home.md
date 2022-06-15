@@ -4,6 +4,7 @@ Welcome to the deeplearning-firedetection wiki!
 * 원페이지 기획서
 > ![원페이지](https://user-images.githubusercontent.com/58381211/173804309-c5c8da6b-5efc-4689-bac6-962934319a22.jpg)
 
+***
 
 
 * colab 주소
