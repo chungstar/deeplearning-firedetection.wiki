@@ -24,6 +24,7 @@ Welcome to the deeplearning-firedetection wiki!
 
 ***
 
+yolov5 설치 및 실행
 
 1. 아나콘다 설치
 > https://www.anaconda.com/
