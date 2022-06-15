@@ -22,6 +22,9 @@ Welcome to the deeplearning-firedetection wiki!
 * 푸시 알림
 > https://drive.google.com/file/d/1KRJxcz1rynWumdg-gH6fMemd305m9V10/view?usp=sharing
 
+***
+
+
 1. 아나콘다 설치
 > https://www.anaconda.com/
 
