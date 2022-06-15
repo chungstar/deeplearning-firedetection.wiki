@@ -1,6 +1,11 @@
 Welcome to the deeplearning-firedetection wiki!
 
 졸업프로젝트
+
+* 시연 영상
+
+[정현규] [오전 5:31] https://youtu.be/Ofo64-esJ1k
+
 * 원페이지 기획서
 > ![원페이지](https://user-images.githubusercontent.com/58381211/173804309-c5c8da6b-5efc-4689-bac6-962934319a22.jpg)
 
